@@ -78,3 +78,4 @@ while z == False:
         print("draw")
     pygame.display.flip()
     clock.tick(60)
+    input("Press Enter to exit...")
